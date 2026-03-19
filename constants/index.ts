@@ -1,0 +1,1 @@
+export const API_URL = "https://agencyapi-bwp7.onrender.com/api/job"
